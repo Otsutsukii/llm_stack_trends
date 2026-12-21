@@ -112,7 +112,7 @@ def render_index(root):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Thomas Tao — AI Research Trends</title>
+<title>AI Research Trends</title>
 <style>
 body {{ margin:0; font-family:system-ui,sans-serif; background:#f8fafc; color:#0f172a; line-height:1.45; }}
 main {{ max-width:1100px; margin:auto; padding:2rem 1.4rem 4rem; }}
@@ -136,8 +136,7 @@ li {{ margin:.4rem 0; }}
 <body><main>
 <section class="hero">
 <p class="eyebrow">About</p>
-<h1>I am Thomas Tao.</h1>
-<p>I am interested in AI.</p>
+<h1>Interested in AI.</h1>
 <p>Find me on <a href="https://github.com/Otsutsukii">GitHub @Otsutsukii</a>.</p>
 </section>
 <h1>AI Research Trends</h1>
