@@ -1,6 +1,6 @@
-# llm_stack_trends
+# AI Research Trends
 
-Static GitHub Pages export of the research paper trend reports and daily comparisons produced by [`Otsutsukii/llm_stack`](https://github.com/Otsutsukii/llm_stack).
+Static GitHub Pages reports for AI research paper trends and daily comparisons.
 
 The published site lives in `docs/` and is served by GitHub Pages:
 
@@ -13,11 +13,11 @@ https://otsutsukii.github.io/llm_stack_trends/
 - `docs/trends/report_brief.html` — commute brief.
 - `docs/trends/clusters/` — standalone cluster pages and all-paper lists.
 - `docs/daily/` — daily reports, plots, tables, JSONL, and markdown.
-- `tools/export_pages.py` — local exporter that rebuilds `docs/` from the report files under `~/.orbital/llm_stack/research_papers/`.
+- `tools/export_pages.py` — local exporter that rebuilds `docs/` from the local research report directory (`REPORTS_ROOT`).
 
 ## Update the Pages site
 
-After regenerating trends or daily reports in the `llm_stack` project:
+After regenerating the trends or daily reports:
 
 ```bash
 cd ~/projects/llm_stack_trends
