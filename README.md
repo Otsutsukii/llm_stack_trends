@@ -38,3 +38,7 @@ Create a zip archive of the site instead:
 ```bash
 ~/miniconda3/envs/orbital-airflow/bin/python tools/export_pages.py --zip
 ```
+
+## License
+
+MIT + NO CLAUDE License (MITNC-1.0). See [`LICENSE`](LICENSE).

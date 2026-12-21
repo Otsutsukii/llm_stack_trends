@@ -126,6 +126,7 @@ h1 {{ margin-bottom:.25rem; }}
 .buttons {{ display:flex; flex-wrap:wrap; gap:.6rem; margin:1rem 0 1.8rem; }}
 .button {{ background:#2563eb; color:white; text-decoration:none; border-radius:8px; padding:.6rem .9rem; font-weight:600; }}
 section {{ background:white; border:1px solid #e2e8f0; border-radius:12px; padding:1.2rem; margin:1.2rem 0; }}
+footer {{ color:#64748b; font-size:.85rem; margin-top:2rem; }}
 table {{ width:100%; border-collapse:collapse; font-size:.88rem; }}
 th,td {{ text-align:left; padding:.5rem; border-bottom:1px solid #e2e8f0; vertical-align:top; }}
 th {{ color:#475569; }}
@@ -155,6 +156,7 @@ li {{ margin:.4rem 0; }}
 <tbody>{cluster_rows or '<tr><td colspan="5" class="muted">No clusters exported yet.</td></tr>'}</tbody>
 </table>
 </section>
+<footer>Licensed under <a href="LICENSE">MITNC-1.0 (MIT + NO CLAUDE)</a> · © 2026 Zhaopeng Tao</footer>
 </main></body></html>
 """
 
@@ -181,6 +183,9 @@ def build_site(root, output_dir):
                 output_dir / "daily" / f"{date}{suffix}",
             )
     (output_dir / ".nojekyll").write_text("", encoding="utf-8")
+    repo_license = REPO_ROOT / "LICENSE"
+    if repo_license.is_file():
+        shutil.copy2(repo_license, output_dir / "LICENSE")
     (output_dir / "index.html").write_text(render_index(root), encoding="utf-8")
     return output_dir
 
