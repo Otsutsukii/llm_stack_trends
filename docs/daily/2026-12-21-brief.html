@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily research brief — 2026-12-21</title>
+<style>
+body { margin:0; font-family:system-ui,sans-serif; background:#f8fafc; color:#0f172a; line-height:1.45; }
+main { max-width:760px; margin:auto; padding:1.4rem; }
+article { background:white; border:1px solid #e2e8f0; border-radius:10px; padding:.9rem; margin:.7rem 0; scroll-margin-top:1rem; }
+article strong { display:block; font-size:1.05rem; }
+article span { color:#475569; font-size:.82rem; }
+article p { margin:.4rem 0; }
+.permalink { font-size:.75rem; color:#64748b; text-decoration:none; font-weight:400; }
+.chips { display:flex; flex-wrap:wrap; gap:.35rem; margin:.35rem 0; }
+.chip { background:#dcfce7; color:#166534; border-radius:999px; padding:.15rem .5rem; font-size:.75rem; font-weight:600; }
+.bar-track { height:7px; background:#e2e8f0; border-radius:999px; margin:.35rem 0; overflow:hidden; }
+.bar-fill { height:100%; background:linear-gradient(90deg,#2563eb,#22c55e); }
+small { color:#64748b; }
+nav a { margin-right:1rem; color:#2563eb; }
+</style></head><body><main>
+<h1>Daily research brief</h1>
+<p>2026-12-21 · 126 new papers · 56 active groups</p>
+<nav><a href="2026-12-21.html">Deep-dive report</a><a href="2026-12-21-table.html">Full table</a></nav>
+<article id="group-44">
+<strong>Looped Transformer Architectures and Efficiency <a class="permalink" href="#group-44">§ share</a></strong>
+<span>5 new · 126 papers total today</span>
+<div class="chips"><span class="chip">67%</span></div>
+<p><b>Innovation highlight:</b> OLT constrains attention/MLP updates to be orthogonal to the hidden state, lowering validation perplexity at 4 and 8 loops across four 81M–330M backbones and increasing decoding throughput by 65–67% at matched perplexity vs. the 8-loop baseline. improvement vs baseline not reported for perplexity delta.</p>
+<p><b>Achievement:</b> OLT constrains attention/MLP updates to be orthogonal to the hidden state, lowering validation perplexity at 4 and 8 loops across four 81M–330M backbones and increasing decoding throughput by 65–67% at matched perplexity vs.</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.29156">Gated Delta Hyper-Connections: Separating Residual Mixing from State Retention</a> — similarity 0.793</p>
+<p><b>Technique mix:</b> Memory / retrieval (2), Safety / security (1) [rare/new], Architecture / model (1) [rare/new], Optimization / efficiency (1) [rare/new]</p>
+<p>The research cluster focuses on looped and recurrent Transformer architectures that reuse shared layers to increase effective computational depth without growing parameter count. A central problem is that each additional loop multiplies inference FLOPs and KV-cache memory overhead, limiting…</p>
+</article><article id="group-47">
+<strong>Diffusion Language Models and Efficient Parallel Decoding <a class="permalink" href="#group-47">§ share</a></strong>
+<span>4 new · 126 papers total today</span>
+<div class="chips"><span class="chip">+7.7 point</span></div>
+<p><b>Innovation highlight:</b> SRD reduces length-induced degeneration via training-free confidence rescaling; improvement vs baseline not reported. LED adds lookahead editing to masked diffusion, yielding +11.4 and +7.7 point average gains over standard MDM SFT across eight benchmarks.</p>
+<p><b>Achievement:</b> LED adds lookahead editing to masked diffusion, yielding +11.4 and +7.7 point average gains over standard MDM SFT across eight benchmarks.</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.28946">Hallucination Detection in Diffusion Language Models via Sparse Token Informativeness</a> — similarity 0.818</p>
+<p><b>Technique mix:</b> Fine-tuning / SFT (1) [rare/new], Prompting / workflow (1) [rare/new], Loss / objective (1) [rare/new], Inference / serving (1) [rare/new]</p>
+<p>This cluster investigates non-autoregressive text generation with diffusion language models (DLMs), focusing on parallel decoding, token commitment schedules, latent refinement, and training objectives. Shared methods include masked/uniform diffusion, confidence-based decoding, lookahead editing,…</p>
+</article><article id="group-55">
+<strong>Synthetic Executable Environments for Agent Training <a class="permalink" href="#group-55">§ share</a></strong>
+<span>4 new · 126 papers total today</span>
+
+<p><b>Innovation highlight:</b> TORSI raises Jev&#x27;s average score from 13.51 to 24.19 on a 0–100 progress scale after two rounds, improving all six game types; improvement vs baseline reported VHD-Play raises Qwen3.6-35B-A3B mean agentic score from 0.204 to 0.815 on a five-family diagnostic; improvement vs baseline reported</p>
+<p><b>Achievement:</b> TORSI raises Jev&#x27;s average score from 13.51 to 24.19 on a 0–100 progress scale after two rounds, improving all six game types; improvement vs baseline reported</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.29131">EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis</a> — similarity 0.837</p>
+<p><b>Technique mix:</b> Fine-tuning / SFT (2), Optimization / efficiency (1) [rare/new], Multimodal / perception (1) [rare/new]</p>
+<p>This cluster focuses on generating controllable, stateful, and verifiable executable environments and tasks to train and evaluate language-model agents, particularly computer-use and terminal agents, when real-world interaction is costly or risky. Methods combine execution-based verification,…</p>
+</article><article id="group-12">
+<strong>Clinical LLM Interactive Diagnostic Evaluation <a class="permalink" href="#group-12">§ share</a></strong>
+<span>4 new · 126 papers total today</span>
+<div class="chips"><span class="chip">76.9%</span><span class="chip">57.0%</span></div>
+<p><b>Innovation highlight:</b> ROUNDS shows answer-option diagnosis accuracy of 76.9% versus 57.0% without options across seven models and 1,035 cases; clinician-framed misleading advice lowered final accuracy by 4.6 to 38.2 percentage points versus lay framing in every model; improvement vs baseline not reported for the framing contrast.</p>
+<p><b>Achievement:</b> ROUNDS shows answer-option diagnosis accuracy of 76.9% versus 57.0% without options across seven models and 1,035 cases; clinician-framed misleading advice lowered final accuracy by 4.6 to 38.2 percentage points versus lay framing in every…</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.29148">ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates</a> — similarity 0.827</p>
+<p><b>Technique mix:</b> Fine-tuning / SFT (1) [rare/new], Safety / security (1) [rare/new], Prompting / workflow (1) [rare/new], RL / reward training (1) [rare/new]</p>
+<p>This cluster addresses the gap between static medical benchmark accuracy and reliable diagnosis in realistic clinical encounters. Research introduces interactive benchmarks (ROUNDS, DiagTrace, KlinikeBench, MedDecisionBench), reinforcement learning and distillation methods for evidence-grounded…</p>
+</article><article id="group-56">
+<strong>Agentic 3D Scene Reconstruction <a class="permalink" href="#group-56">§ share</a></strong>
+<span>4 new · 126 papers total today</span>
+<div class="chips"><span class="chip">20%</span></div>
+<p><b>Innovation highlight:</b> Unravel: training-free agentic peeling, point-cloud spatial recovery, and physical settling reportedly recover more objects and improve physical plausibility versus existing methods, but numeric deltas are not reported (improvement vs baseline not reported).</p>
+<p><b>Achievement:</b> AHa-3D: 3D-based feedback and numerical solvers reduce Chamfer Distance by 20% and halve photometric loss versus the best prior method on HARMONY300.</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.28413">MetHoR: Metric Hand Motion Reconstruction from Egocentric Videos</a> — similarity 0.783</p>
+<p><b>Technique mix:</b> Multimodal / perception (3), Context compression (1) [rare/new]</p>
+<p>This cluster studies reconstructing, editing, and evaluating complete multi-object 3D scenes from images or video, with a rising emphasis on interactive, physically plausible assets and agentic feedback loops. Work includes training-free single-image scene unravelling, feed-forward spatial relation…</p>
+</article><article id="group-72">
+<strong>Latent World Models for Action-Conditioned Planning <a class="permalink" href="#group-72">§ share</a></strong>
+<span>3 new · 126 papers total today</span>
+<div class="chips"><span class="chip">6x</span><span class="chip">13.9x</span><span class="chip">5.5x</span></div>
+<p><b>Innovation highlight:</b> LaLa-World reaches comparable planning to an RAEv2 video-generation baseline with 6x less training cost and 13.9x faster planning; LaLa-Policy gives up to 5.5x faster inference than Cosmos Policy.</p>
+<p><b>Achievement:</b> LaLa-World reaches comparable planning to an RAEv2 video-generation baseline with 6x less training cost and 13.9x faster planning; LaLa-Policy gives up to 5.5x faster inference than Cosmos Policy.</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.28528">A$^2$-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models</a> — similarity 0.817</p>
+<p><b>Technique mix:</b> Multimodal / perception (2), Memory / retrieval (1) [rare/new]</p>
+<p>This cluster addresses learning compact latent world models that support model-predictive control and policy learning. Papers focus on making latent dynamics action-sensitive, disentangled from nuisance appearance, hierarchical over long horizons, and efficient by leveraging language-conditioned…</p>
+</article><article id="group-40">
+<strong>Physically Consistent and Controllable Video Generation <a class="permalink" href="#group-40">§ share</a></strong>
+<span>3 new · 126 papers total today</span>
+
+<p><b>Innovation highlight:</b> VideoCoCo improves OmniWeaving on PhyGenBench from 0.475 to 0.558 (+0.083) and on VBench-2.0 from 52.18 to 77.88 (+25.70) using executable Blender code as process-level chain-of-thought.</p>
+<p><b>Achievement:</b> VideoCoCo improves OmniWeaving on PhyGenBench from 0.475 to 0.558 (+0.083) and on VBench-2.0 from 52.18 to 77.88 (+25.70) using executable Blender code as process-level chain-of-thought.</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.29424">FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation</a> — similarity 0.791</p>
+<p><b>Technique mix:</b> Multimodal / perception (1) [rare/new], Prompting / workflow (1) [rare/new], Fine-tuning / SFT (1) [rare/new]</p>
+<p>This cluster addresses the gap between visually convincing video generation and physical/constraint fidelity, where models produce identity changes, wrong event order, and incoherent dynamics. Papers propose benchmarks and training-free or agentic frameworks that introduce executable code (e.g.,…</p>
+</article><article id="group-75">
+<strong>LLM Agents for Optimization and Model Improvement <a class="permalink" href="#group-75">§ share</a></strong>
+<span>3 new · 126 papers total today</span>
+
+<p><b>Innovation highlight:</b> OPTICYCLE/OPTISTATE execution-guided revision improved macro accuracy up to 49.46 percentage points over direct generation across all 11 Qwen models (0.6B-27B) and nine benchmarks (2,634 problems).</p>
+<p><b>Achievement:</b> OPTICYCLE/OPTISTATE execution-guided revision improved macro accuracy up to 49.46 percentage points over direct generation across all 11 Qwen models (0.6B-27B) and nine benchmarks (2,634 problems).</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.27847">Difficulty-Aware Inference-Time Steering for Large Language Models</a> — similarity 0.765</p>
+<p><b>Technique mix:</b> Loss / objective (1) [rare/new], Optimization / efficiency (1) [rare/new], Prompting / workflow (1) [rare/new]</p>
+<p>The cluster focuses on using large language models as autonomous agents to automate engineering and decision-making tasks, including optimization modeling, infrastructure development, model routing, and research experiments. Shared methods include inference-time harnesses, multi-agent frameworks,…</p>
+</article><article id="group-65">
+<strong>LLMs for Scientific Review and Research <a class="permalink" href="#group-65">§ share</a></strong>
+<span>3 new · 126 papers total today</span>
+<div class="chips"><span class="chip">-42%</span><span class="chip">2.4x</span><span class="chip">-15%</span></div>
+<p><b>Innovation highlight:</b> A reference-only multi-agent pipeline with cross-model review and Swiss tournament selection raised idea-recovery Match rates to approx. 23-42%, an approx. 2.4x lift over the best single-model baseline (which achieved approx. 3-15%).</p>
+<p><b>Achievement:</b> A reference-only multi-agent pipeline with cross-model review and Swiss tournament selection raised idea-recovery Match rates to approx. 23-42%, an approx. 2.4x lift over the best single-model baseline (which achieved approx. 3-15%).</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.28704">Estimand-Aligned Natural-Language Hypothesis Discovery: Probing What the ML Community Recognizes as a Contribution</a> — similarity 0.718</p>
+<p><b>Technique mix:</b> Memory / retrieval (1) [rare/new], Evaluation / benchmark (1) [rare/new], RL / reward training (1) [rare/new]</p>
+<p>The shared research problem is evaluating how large language models can assist—and where they still fail—in scientific literature discovery, synthesis, idea generation, editorial screening, and peer review. Representative studies construct controlled benchmarks using real papers, citation graphs,…</p>
+</article><article id="group-63">
+<strong>Matrix-Sign Optimizers and Spectral Training Theory <a class="permalink" href="#group-63">§ share</a></strong>
+<span>3 new · 126 papers total today</span>
+
+<p><b>Innovation highlight:</b> Muon achieves a provable complexity speedup over SGD and SGDM ranging from Θ(m) under isotropic noise to Θ(m²) under spectrally concentrated noise, versus SGD/SGDM upper/lower bounds that incur order-m slowdowns (improvement vs baseline not reported).</p>
+<p><b>Achievement:</b> 3 new papers average 0.69 similarity to prior work; quantitative improvement vs baseline not reported in the supplied abstract.</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.29078">How Much Can Loops Replace Parameters? Sharp Parameter-Computation Frontiers for Looped Neural Networks</a> — similarity 0.720</p>
+<p><b>Technique mix:</b> Safety / security (1) [rare/new], Architecture / model (1) [rare/new], Memory / retrieval (1) [rare/new]</p>
+<p>This cluster examines the matrix-sign optimizer Muon through complexity theory, spectral geometry, and feature-learning dynamics, asking when and why spectral orthogonalization of matrix updates outperforms Euclidean SGD. Papers establish dimension-dependent separations under operator-norm…</p>
+</article><article id="group-77">
+<strong>LLM Judge Reliability and Decision Models <a class="permalink" href="#group-77">§ share</a></strong>
+<span>3 new · 126 papers total today</span>
+<div class="chips"><span class="chip">26.8%</span></div>
+<p><b>Innovation highlight:</b> VoirDire counterfactual interventions reduce MAE by up to 26.8% on continuous-score tasks and improve accuracy by up to 5.3 percentage points on binary/preference tasks versus existing LLM-judge aggregation baselines.</p>
+<p><b>Achievement:</b> VoirDire counterfactual interventions reduce MAE by up to 26.8% on continuous-score tasks and improve accuracy by up to 5.3 percentage points on binary/preference tasks versus existing LLM-judge aggregation baselines.</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.29149">MIRA-MINT: A German Benchmark for Generating and Checking STEM Teaching Material with Language Models</a> — similarity 0.748</p>
+<p><b>Technique mix:</b> Evaluation / benchmark (1) [rare/new], Multimodal / perception (1) [rare/new], Context compression (1) [rare/new]</p>
+<p>Research addresses reliability of LLM-as-a-judge evaluation and multi-judge aggregation, focusing on biases such as verbosity, identity, leniency, and shared error patterns. Methods include counterfactual intervention, calibrated weighted voting, decision-model cascades, blockchain audit trails,…</p>
+</article><article id="group-27">
+<strong>Graph Foundation Models and LLM Graph Reasoning <a class="permalink" href="#group-27">§ share</a></strong>
+<span>3 new · 126 papers total today</span>
+<div class="chips"><span class="chip">53.5%</span><span class="chip">69.1%</span><span class="chip">33.0%</span><span class="chip">41.5%</span></div>
+<p><b>Innovation highlight:</b> GTA lifts Phi-4 from 53.5% to 69.1% on GT Bench easy split and from 33.0% to 41.5% on hard split, outperforming eight prompting and agent baselines. TAG-DLM improves over the strongest baseline by up to 3.9 points on three TAG benchmarks across two tasks.</p>
+<p><b>Achievement:</b> GTA lifts Phi-4 from 53.5% to 69.1% on GT Bench easy split and from 33.0% to 41.5% on hard split, outperforming eight prompting and agent baselines.</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.28435">GFM-UIB: Unlearning for Graph Foundation Models via Information Bottleneck</a> — similarity 0.716</p>
+<p><b>Technique mix:</b> Safety / security (1) [rare/new], Evaluation / benchmark (1) [rare/new], Fine-tuning / SFT (1) [rare/new]</p>
+<p>Papers in this cluster address graph learning and reasoning, often combining language models with graph structure. Shared problems include generalizing graph foundation models across tasks and modalities, enabling LLMs to reason over structured graph data, and improving message passing and label…</p>
+</article><article id="group-18">
+<strong>LLM Agents for Automated Hardware Design <a class="permalink" href="#group-18">§ share</a></strong>
+<span>3 new · 126 papers total today</span>
+<div class="chips"><span class="chip">20.5%</span><span class="chip">49.0%</span><span class="chip">28.5 pp</span><span class="chip">96.1%</span></div>
+<p><b>Innovation highlight:</b> CorrectRTL: Pass@1 improved from 20.5% to 49.0% (28.5 pp) on ScaleBench versus its baseline; up to 96.1% Pass@1 on VerilogEval. ChipMEM: equivalence-passing outputs 39/54 vs 35/54 without memory on RTLRewriter-Bench; mean area improvement 8.69% vs 5.66%; held-out tasks 20/20 vs 18/20.</p>
+<p><b>Achievement:</b> CorrectRTL: Pass@1 improved from 20.5% to 49.0% (28.5 pp) on ScaleBench versus its baseline; up to 96.1% Pass@1 on VerilogEval.</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.29125">CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels</a> — similarity 0.775</p>
+<p><b>Technique mix:</b> Safety / security (1) [rare/new], Fine-tuning / SFT (1) [rare/new], RL / reward training (1) [rare/new]</p>
+<p>This cluster examines whether large language model (LLM) agents can make electronic design automation (EDA) and hardware design workflows reliable. The shared problem is long-horizon, tool-interactive engineering with black-box circuits, synthesizable RTL, verification, and physical design.</p>
+</article><article id="group-23">
+<strong>Diagnosing and fixing visual evidence use in VLMs <a class="permalink" href="#group-23">§ share</a></strong>
+<span>3 new · 126 papers total today</span>
+
+<p><b>Innovation highlight:</b> GapSight raises InternVL2.5-8B six-benchmark average from 52.25 to 64.29 (+12.04) versus Base no-zoom, above CropVLM (57.16), ViCrop (55.84), and ZoomRefine (54.43).</p>
+<p><b>Achievement:</b> GapSight raises InternVL2.5-8B six-benchmark average from 52.25 to 64.29 (+12.04) versus Base no-zoom, above CropVLM (57.16), ViCrop (55.84), and ZoomRefine (54.43).</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.29107">On Confidence Estimation in Knowledge-Based Visual Question Answering</a> — similarity 0.797</p>
+<p><b>Technique mix:</b> Multimodal / perception (2), Memory / retrieval (1) [rare/new]</p>
+<p>This cluster examines failure modes in vision-language models (VLMs)—such as ignoring visual evidence, losing detail after global image compression, and over-relying on textual priors—and proposes interventions including selective visual re-reading, visual sensitivity diagnostics,…</p>
+</article><article id="group-16">
+<strong>Agentic LLM Cybersecurity Benchmarking and Vulnerability Discovery <a class="permalink" href="#group-16">§ share</a></strong>
+<span>3 new · 126 papers total today</span>
+<div class="chips"><span class="chip">47.0%</span><span class="chip">32.8%</span><span class="chip">41.11 points</span></div>
+<p><b>Innovation highlight:</b> AHA raised first-attempt attack success to 47.0% versus 32.8% for the strongest search baseline, with fewer queries; converting missing checks into verification rules lowered multi-turn attack success by 41.11 points versus prior attack success.</p>
+<p><b>Achievement:</b> AHA raised first-attempt attack success to 47.0% versus 32.8% for the strongest search baseline, with fewer queries; converting missing checks into verification rules lowered multi-turn attack success by 41.11 points versus prior attack…</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.29063">CryptoBench-SC: A Benchmark for Verifiable Evaluation of Agents in Symmetric Cryptanalysis</a> — similarity 0.737</p>
+<p><b>Technique mix:</b> Safety / security (2), Theory / analysis (1) [rare/new]</p>
+<p>This cluster develops agentic frameworks, benchmarks, and training data for cybersecurity tasks including vulnerability discovery, patching, red-teaming, and reverse engineering. A recurring problem is that benchmark validity and agent reliability are undermined by data contamination, memorized…</p>
+</article><article id="group-29">
+<strong>Multimodal Molecular Foundation Models and Agentic Design <a class="permalink" href="#group-29">§ share</a></strong>
+<span>3 new · 126 papers total today</span>
+
+<p><b>Innovation highlight:</b> SciReasoner discretizes coordinates/topologies into a native structural vocabulary, raising Cellular Component F_max from 0.42 to 0.55 and retrosynthesis accuracy from 0.63 to 0.72 versus prior baselines.</p>
+<p><b>Achievement:</b> SciReasoner discretizes coordinates/topologies into a native structural vocabulary, raising Cellular Component F_max from 0.42 to 0.55 and retrosynthesis accuracy from 0.63 to 0.72 versus prior baselines.</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.28043">PROPEL: Global Evolutionary Latents for Autoregressive Protein Language Models</a> — similarity 0.822</p>
+<p><b>Technique mix:</b> Inference / serving (1) [rare/new], Fine-tuning / SFT (1) [rare/new], Context compression (1) [rare/new]</p>
+<p>This cluster addresses integrating molecular representations, scientific reasoning, and generative design across chemistry, biology, and materials. Representative works propose structure-aware multimodal foundation models, masked diffusion and inference-time alignment for controllable optimization,…</p>
+</article><article id="group-10">
+<strong>AI Earth system forecasting models <a class="permalink" href="#group-10">§ share</a></strong>
+<span>3 new · 126 papers total today</span>
+<div class="chips"><span class="chip">17.6%</span><span class="chip">18x</span></div>
+<p><b>Innovation highlight:</b> WeatherCraft reduces day-15 normalized RMSE by 17.6% versus the strongest evaluated deterministic baseline and achieves ~18x inference speedup over GenCast with KV caching.</p>
+<p><b>Achievement:</b> WeatherCraft reduces day-15 normalized RMSE by 17.6% versus the strongest evaluated deterministic baseline and achieves ~18x inference speedup over GenCast with KV caching.</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.28895">Plan Globally, Act Locally: Adaptive Segment Forecasting for Long-Horizon Human Mobility</a> — similarity 0.729</p>
+<p><b>Technique mix:</b> Fine-tuning / SFT (1) [rare/new], Prompting / workflow (1) [rare/new], Architecture / model (1) [rare/new]</p>
+<p>The cluster addresses probabilistic and generative Earth-system forecasting from sparse satellite, station, and reanalysis observations. Shared methods include transformer and diffusion world models, spherical graph meshes, tokenized autoregressive rollouts, reinforcement-learning post-training,…</p>
+</article><article id="group-42">
+<strong>Efficient Long-Video and Streaming Video Understanding <a class="permalink" href="#group-42">§ share</a></strong>
+<span>3 new · 126 papers total today</span>
+<div class="chips"><span class="chip">3.06%</span><span class="chip">+11.0%</span><span class="chip">+9.9%</span><span class="chip">0.24%</span></div>
+<p><b>Innovation highlight:</b> PREM, a memory-token-free recurrent memory for frozen VLMs, improved macro-average accuracy by 3.06% at a 16-frame budget on Qwen2.5-VL-3B versus frozen baselines, with +11.0% action antonym and +9.9% needle retrieval, tuning 0.24% of parameters (3 cited).</p>
+<p><b>Achievement:</b> PREM, a memory-token-free recurrent memory for frozen VLMs, improved macro-average accuracy by 3.06% at a 16-frame budget on Qwen2.5-VL-3B versus frozen baselines, with +11.0% action antonym and +9.9% needle retrieval, tuning 0.24% of…</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.28931">InMem: Your VLM Already Knows What to Remember in Streaming Video</a> — similarity 0.871</p>
+<p><b>Technique mix:</b> Fine-tuning / SFT (2), Context compression (1) [rare/new]</p>
+<p>These papers address how vision-language and multimodal models can answer context-dependent queries over long or continuously streaming video while operating under strict token, KV-cache, and compute budgets. Shared problems include retrieving temporally scattered evidence, preventing visual…</p>
+</article><article id="group-14">
+<strong>Vision-Language-Action Model Enhancement for Robotic Manipulation <a class="permalink" href="#group-14">§ share</a></strong>
+<span>3 new · 126 papers total today</span>
+<div class="chips"><span class="chip">66.7%</span></div>
+<p><b>Innovation highlight:</b> NestedVLA consolidates three independently fine-tuned RL policies without original training data, achieving 66.7% average success, a 41.1 percentage-point improvement over the strongest model-merging baseline, and within 1 percentage point of per-task fine-tuning on ManiSkill.</p>
+<p><b>Achievement:</b> NestedVLA consolidates three independently fine-tuned RL policies without original training data, achieving 66.7% average success, a 41.1 percentage-point improvement over the strongest model-merging baseline, and within 1 percentage point…</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.28879">Native-RUA: Learning to Use Robots Beyond Action Policies</a> — similarity 0.804</p>
+<p><b>Technique mix:</b> RL / reward training (1) [rare/new], Context compression (1) [rare/new], Prompting / workflow (1) [rare/new]</p>
+<p>The cluster addresses improving Vision-Language-Action (VLA) models for robotic manipulation, focusing on action generation quality, long-horizon task composition, memory for partially observable tasks, and efficient consolidation of separately fine-tuned skills. Methods include world-model-based…</p>
+</article><article id="group-71">
+<strong>Real-World Long-Horizon Agent Benchmarks <a class="permalink" href="#group-71">§ share</a></strong>
+<span>3 new · 126 papers total today</span>
+<div class="chips"><span class="chip">15.2%</span></div>
+<p><b>Innovation highlight:</b> Long-Horizon-Terminal-Bench decomposes 46 tasks into fine-grained graded subtasks, enabling dense intermediate rewards versus final-outcome-only terminal benchmarks; strongest model reaches 15.2% pass@1 at 0.95 partial-reward threshold and 10.9% at 1.0, versus mean 4.3% and 1.7% across models (improvement vs baseline not reported).</p>
+<p><b>Achievement:</b> Long-Horizon-Terminal-Bench decomposes 46 tasks into fine-grained graded subtasks, enabling dense intermediate rewards versus final-outcome-only terminal benchmarks; strongest model reaches 15.2% pass@1 at 0.95 partial-reward threshold and…</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.28044">Ageval: Composable and Durable Framework for Evaluating Long-Running Agents</a> — similarity 0.764</p>
+<p><b>Technique mix:</b> Fine-tuning / SFT (1) [rare/new], Inference / serving (1) [rare/new], Prompting / workflow (1) [rare/new]</p>
+<p>This cluster introduces benchmarks for autonomous agents operating in complex, realistic environments rather than clean, isolated tasks. Papers construct benchmarks from production user sessions, researcher workspaces, healthcare environments, business spreadsheets, and long-horizon terminal…</p>
+</article>
+</main></body></html>
