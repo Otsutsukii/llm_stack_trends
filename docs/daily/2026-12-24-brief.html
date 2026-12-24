@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily research brief — 2026-12-24</title>
+<style>
+body { margin:0; font-family:system-ui,sans-serif; background:#f8fafc; color:#0f172a; line-height:1.45; }
+main { max-width:760px; margin:auto; padding:1.4rem; }
+article { background:white; border:1px solid #e2e8f0; border-radius:10px; padding:.9rem; margin:.7rem 0; scroll-margin-top:1rem; }
+article strong { display:block; font-size:1.05rem; }
+article span { color:#475569; font-size:.82rem; }
+article p { margin:.4rem 0; }
+.permalink { font-size:.75rem; color:#64748b; text-decoration:none; font-weight:400; }
+.chips { display:flex; flex-wrap:wrap; gap:.35rem; margin:.35rem 0; }
+.chip { background:#dcfce7; color:#166534; border-radius:999px; padding:.15rem .5rem; font-size:.75rem; font-weight:600; }
+.bar-track { height:7px; background:#e2e8f0; border-radius:999px; margin:.35rem 0; overflow:hidden; }
+.bar-fill { height:100%; background:linear-gradient(90deg,#2563eb,#22c55e); }
+small { color:#64748b; }
+nav a { margin-right:1rem; color:#2563eb; }
+</style></head><body><main>
+<h1>Daily research brief</h1>
+<p>2026-12-24 · 113 new papers · 61 active groups</p>
+<nav><a href="2026-12-24.html">Deep-dive report</a><a href="2026-12-24-table.html">Full table</a></nav>
+<article id="group-3">
+<strong>KV Cache Compression for Long-Context LLM Inference <a class="permalink" href="#group-3">§ share</a></strong>
+<span>5 new · 113 papers total today</span>
+<div class="chips"><span class="chip">-100%</span><span class="chip">-32x</span><span class="chip">-23%</span></div>
+<p><b>Innovation highlight:</b> VerKV provides (ε, δ) attention approximation guarantees and reports 90-100% of dense quality at 32K context with 8-32x lower GPU memory and 2-23% cache fetches per token; improvement vs baseline not reported for the quality/memory numbers themselves, though PoissonComp is stated to outperform state-of-the-art KV</p>
+<p><b>Achievement:</b> VerKV provides (ε, δ) attention approximation guarantees and reports 90-100% of dense quality at 32K context with 8-32x lower GPU memory and 2-23% cache fetches per token; improvement vs baseline not reported for the quality/memory numbers…</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.37607">AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference</a> — similarity 0.851</p>
+<p><b>Technique mix:</b> Memory / retrieval (2), Inference / serving (2), Context compression (1) [rare/new]</p>
+<p>This cluster addresses the memory and latency bottleneck of the key-value (KV) cache in long-context and agentic LLM inference. Shared problems include GPU HBM capacity limits, CPU-to-GPU transfer overhead, accuracy loss under aggressive compression, and adaptation to varying latency/memory…</p>
+</article><article id="group-26">
+<strong>Benchmarking Autonomous Scientific Research Agents <a class="permalink" href="#group-26">§ share</a></strong>
+<span>4 new · 113 papers total today</span>
+<div class="chips"><span class="chip">68.0%</span><span class="chip">85%</span><span class="chip">7%</span></div>
+<p><b>Innovation highlight:</b> Diagnostic decomposition of hypothesis-driven planning into four scored reasoning steps; stronger agents outperform Bayesian optimization and Latin hypercube baselines, but no numeric delta vs baseline is reported—improvement vs baseline not reported.</p>
+<p><b>Achievement:</b> CausalGame evaluates causal thinking under selection bias, measurement error, and hidden confounders; best of 30 agents reaches 68.0% survival vs analytical optima of 78–85%, and only 5–7% of sessions earn causal-reasoning…</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.37602">AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation</a> — similarity 0.822</p>
+<p><b>Technique mix:</b> Multimodal / perception (1) [rare/new], Memory / retrieval (1) [rare/new], Context compression (1) [rare/new], Fine-tuning / SFT (1) [rare/new]</p>
+<p>This cluster evaluates LLM-based agents on scientific research workflows, including experiment planning, causal reasoning, data analysis, literature retrieval, and autonomous discovery. Methods include expert-curated benchmarks, hybrid deterministic/LLM-judge scoring, trajectory-level diagnostics,…</p>
+</article><article id="group-23">
+<strong>Diagnosing and fixing visual evidence use in VLMs <a class="permalink" href="#group-23">§ share</a></strong>
+<span>4 new · 113 papers total today</span>
+
+<p><b>Innovation highlight:</b> GapSight raises InternVL2.5-8B six-benchmark average from 52.25 to 64.29 (+12.04) versus Base no-zoom, above CropVLM (57.16), ViCrop (55.84), and ZoomRefine (54.43).</p>
+<p><b>Achievement:</b> GapSight raises InternVL2.5-8B six-benchmark average from 52.25 to 64.29 (+12.04) versus Base no-zoom, above CropVLM (57.16), ViCrop (55.84), and ZoomRefine (54.43).</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.36725">NeuroVQA: Brain-Inspired Multimodal Proof Magnification for Knowledge-Based Visual Question Answering</a> — similarity 0.772</p>
+<p><b>Technique mix:</b> Fine-tuning / SFT (1) [rare/new], Context compression (1) [rare/new], Memory / retrieval (1) [rare/new], Multimodal / perception (1) [rare/new]</p>
+<p>This cluster examines failure modes in vision-language models (VLMs)—such as ignoring visual evidence, losing detail after global image compression, and over-relying on textual priors—and proposes interventions including selective visual re-reading, visual sensitivity diagnostics,…</p>
+</article><article id="group-68">
+<strong>LLM Unlearning and Representation Leakage <a class="permalink" href="#group-68">§ share</a></strong>
+<span>4 new · 113 papers total today</span>
+
+<p><b>Innovation highlight:</b> PARS adversarially suppresses extractable information from hidden states; reported stronger erasure under probing and relearning than all evaluated baselines, but improvement vs baseline not reported numerically.</p>
+<p><b>Achievement:</b> 4 new papers average 0.77 similarity to prior work; quantitative improvement vs baseline not reported in the supplied abstract.</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.36559">Who Modulates Verbatim Memorization? Identifying One Single Neuron to Reduce It yet Preserve LLM Capability</a> — similarity 0.782</p>
+<p><b>Technique mix:</b> Safety / security (3), Fine-tuning / SFT (1) [rare/new]</p>
+<p>This cluster addresses privacy and security failures in LLM unlearning and deployment: output-level unlearning can leave sensitive information recoverable from hidden representations; model snapshots and encrypted reasoning traces leak data via side channels; and token-timing and weight-inspection…</p>
+</article><article id="group-74">
+<strong>Human-Aware Multi-Turn Dialogue Agents <a class="permalink" href="#group-74">§ share</a></strong>
+<span>3 new · 113 papers total today</span>
+<div class="chips"><span class="chip">90.02%</span><span class="chip">88.74%</span></div>
+<p><b>Innovation highlight:</b> LLMs Get Lost in Evolving User Intent reports substantial static-to-evolving-intent performance drops across model families, but no numeric delta versus a baseline is supplied; improvement vs baseline not reported.</p>
+<p><b>Achievement:</b> Intern-Decision&#x27;s 4B model reaches 90.02% unweighted average accuracy over seven suites versus 88.74% for Jev v1.13.0 (+1.28 percentage points); temperature scaling lowers Brier from 0.628 to 0.550 and ECE from 0.213 to 0.089.</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.36176">Human-Grounded User Dynamics for Evaluating and Training Tool-Calling Agents</a> — similarity 0.783</p>
+<p><b>Technique mix:</b> Theory / analysis (1) [rare/new], Evaluation / benchmark (1) [rare/new], Fine-tuning / SFT (1) [rare/new]</p>
+<p>This cluster develops simulated-user frameworks and benchmarks to evaluate how well language-model agents handle multi-turn interaction with evolving human intent, user personas, beliefs, and goals. Methods include decoupled user simulators, persona-conditioned evaluators, mental-state-aware…</p>
+</article><article id="group-35">
+<strong>Hindsight credit assignment for LLM agents <a class="permalink" href="#group-35">§ share</a></strong>
+<span>3 new · 113 papers total today</span>
+<div class="chips"><span class="chip">13.3 points</span><span class="chip">11.0 points</span></div>
+<p><b>Innovation highlight:</b> AHEAD raises task success by 13.3 points on ALFWorld and 11.0 points on WebShop at 7B over GRPO, using step-aware hindsight distillation and corrective hints on error steps.</p>
+<p><b>Achievement:</b> AHEAD raises task success by 13.3 points on ALFWorld and 11.0 points on WebShop at 7B over GRPO, using step-aware hindsight distillation and corrective hints on error steps.</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.37570">Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning</a> — similarity 0.844</p>
+<p><b>Technique mix:</b> RL / reward training (3)</p>
+<p>This cluster addresses sparse terminal reward credit assignment and exploration in long-horizon LLM agent reinforcement learning, often around GRPO-style optimization. Methods decompose advantages, use hindsight or branch-based estimation, learning scaffolds, and asynchronous optimization;…</p>
+</article><article id="group-76">
+<strong>Low-Bit LLM Quantization and Mixed-Precision Training <a class="permalink" href="#group-76">§ share</a></strong>
+<span>3 new · 113 papers total today</span>
+<div class="chips"><span class="chip">2.03%</span><span class="chip">1.51%</span><span class="chip">state-of-the-art</span><span class="chip">80%</span><span class="chip">1.97×</span></div>
+<p><b>Innovation highlight:</b> Q-PACE re-assigns layer precision using perturbation-recalibrated curvature and reports comparable loss under substantially lower memory budgets; improvement vs baseline not reported numerically.</p>
+<p><b>Achievement:</b> E8-QAT uses an implicit E8 lattice codebook at 2 bits, improving IFEval by 2.03% and LiveCodeBench by 1.51% over the state-of-the-art baseline, with 80% peak-memory reduction and 1.97× BF16 decoding throughput.</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.36908">DepthQuant: Depth Error Propagation for Mixed-Precision Bit Allocation</a> — similarity 0.851</p>
+<p><b>Technique mix:</b> Context compression (2), Fine-tuning / SFT (1) [rare/new]</p>
+<p>This cluster addresses the challenge of retaining large language model accuracy and latency efficiency under aggressive weight and recurrent-state quantization. Methods span quantization-aware training with learned precision allocation or lattice codebooks, post-training decomposition and…</p>
+</article><article id="group-61">
+<strong>Mechanistic Interpretability of Language Models <a class="permalink" href="#group-61">§ share</a></strong>
+<span>3 new · 113 papers total today</span>
+<div class="chips"><span class="chip">97.6%</span><span class="chip">57%</span></div>
+<p><b>Innovation highlight:</b> Belief-state probes achieve peak R^2 of 0.83–0.99 across six open-source LLMs and 40 HMMs; improvement vs baseline not reported. Oracle residual replacement recovers 97.6% of distractor-induced accuracy drop across four downstream tasks, while a ~10-head knockout recovers 57%; both improvement vs baseline not reported.</p>
+<p><b>Achievement:</b> Oracle residual replacement recovers 97.6% of distractor-induced accuracy drop across four downstream tasks, while a ~10-head knockout recovers 57%; both improvement vs baseline not reported.</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.36214">Weight-Space Programming as Knowledge Editing: An Exploratory Study of Agent Strategies</a> — similarity 0.760</p>
+<p><b>Technique mix:</b> Loss / objective (1) [rare/new], Multimodal / perception (1) [rare/new], Memory / retrieval (1) [rare/new]</p>
+<p>This cluster investigates the internal representations and computations of neural networks, especially large language models, to render them interpretable and controllable. Methods include probing residual streams for belief states, causal interventions such as activation patching and steering,…</p>
+</article><article id="group-70">
+<strong>LLM Agent Failure Attribution and Verification <a class="permalink" href="#group-70">§ share</a></strong>
+<span>3 new · 113 papers total today</span>
+<div class="chips"><span class="chip">6.2 points</span><span class="chip">6.4 points</span></div>
+<p><b>Innovation highlight:</b> VeriHarness reports gains over a single rollout of 6.2 points with Gemini 3.5 Flash and 6.4 points with Claude Opus 4.8 across five long-horizon workspace benchmarks; improvement vs baseline not reported for the component skills.</p>
+<p><b>Achievement:</b> VeriHarness reports gains over a single rollout of 6.2 points with Gemini 3.5 Flash and 6.4 points with Claude Opus 4.8 across five long-horizon workspace benchmarks; improvement vs baseline not reported for the component skills.</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.36177">Rewriting Their Own Rules: Verifier Signals and Specification Violations in Self-Improving LLM Agents</a> — similarity 0.780</p>
+<p><b>Technique mix:</b> Context compression (1) [rare/new], Safety / security (1) [rare/new], Prompting / workflow (1) [rare/new]</p>
+<p>This cluster examines how to verify, diagnose, and govern LLM agents executing long-horizon tasks, where final outputs or replies may conceal errors, unsafe actions, unauthorized state changes, or overclaimed completion. Shared approaches include agentic verifiers with evidence tools and reusable…</p>
+</article><article id="group-64">
+<strong>Adaptive Evidence Routing and Agentic Retrieval <a class="permalink" href="#group-64">§ share</a></strong>
+<span>3 new · 113 papers total today</span>
+<div class="chips"><span class="chip">75.6%</span><span class="chip">15.9%</span><span class="chip">15.0%</span></div>
+<p><b>Innovation highlight:</b> RECAST reports a 75.6% mean success rate across six benchmark families, outperforming the strongest large-model baseline by 15.9% and improving over the strongest baseline by 15.0% on three held-out benchmarks.</p>
+<p><b>Achievement:</b> RECAST reports a 75.6% mean success rate across six benchmark families, outperforming the strongest large-model baseline by 15.9% and improving over the strongest baseline by 15.0% on three held-out benchmarks.</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.36145">TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval</a> — similarity 0.844</p>
+<p><b>Technique mix:</b> Memory / retrieval (2), RL / reward training (1) [rare/new]</p>
+<p>This cluster addresses the limitation of standard retrieval-augmented generation: relevant evidence is often distributed across multiple sources and must be constructed through sequential retrieval, computation, filtering, or verification rather than returned by a single similarity search. Papers…</p>
+</article><article id="group-9">
+<strong>LLM Reliability, Faithfulness and Calibration <a class="permalink" href="#group-9">§ share</a></strong>
+<span>3 new · 113 papers total today</span>
+<div class="chips"><span class="chip">2.2x</span></div>
+<p><b>Innovation highlight:</b> ConfidenceBench reports Brier scores of 0.103 for Claude Opus 4.6 and Gemini 3.1 Pro Preview versus a calibrated-random baseline of 0.1875 (delta 0.0845); Gemini 3.1 Flash-Lite scores 0.367, worse than the baseline; improvement vs baseline reported only via those Brier comparisons (improvement vs baseline not</p>
+<p><b>Achievement:</b> AnyJev lowers order-flip rate from 0.33 to 0.14 and from 0.33 to 0.18 using label-prior removal and cyclic option-rotation averaging; adaptive rotation cuts reads to 10.6 of 18 and 7.3 in serving, serving 2.2x decisions/second on vLLM…</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.36830">CLARA: Clarification-Driven Measurement of Input Ambiguity in LLMs</a> — similarity 0.822</p>
+<p><b>Technique mix:</b> Optimization / efficiency (1) [rare/new], Evaluation / benchmark (1) [rare/new], Memory / retrieval (1) [rare/new]</p>
+<p>This cluster examines whether large language models&#x27; outputs—answers, explanations, confidence estimates, and typed decisions—faithfully reflect reliable internal beliefs, calibration, and reasoning. Across diverse benchmarks and model families, studies operationalize behavioral probes such as…</p>
+</article><article id="group-43">
+<strong>Fine-Grained Credit Assignment in RLVR for LLM Reasoning <a class="permalink" href="#group-43">§ share</a></strong>
+<span>3 new · 113 papers total today</span>
+
+<p><b>Innovation highlight:</b> SCAPO improves AIME 2024-2026 accuracy over GRPO by 5.63 and 4.17 percentage points on Qwen3-4B-Base and Qwen3-1.7B-Base, respectively. Cliff outperforms on-policy distillation by 15% and standard GRPO by 7% across 12 scenarios using first-mistake-derived token advantages.</p>
+<p><b>Achievement:</b> SCAPO improves AIME 2024-2026 accuracy over GRPO by 5.63 and 4.17 percentage points on Qwen3-4B-Base and Qwen3-1.7B-Base, respectively.</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.36734">Experts, Generalists, or Distillation? Reinforcement Learning Post-Training Recipes for Planning</a> — similarity 0.811</p>
+<p><b>Technique mix:</b> RL / reward training (3)</p>
+<p>Research on improving reinforcement learning with verifiable rewards (RLVR) for LLM reasoning by refining token-level credit assignment, prompt selection, and training stability. Core problems include coarse outcome-only rewards, positive-credit contamination, wasted rollouts on uninformative…</p>
+</article><article id="group-31">
+<strong>Agentic and LLM-based recommender systems <a class="permalink" href="#group-31">§ share</a></strong>
+<span>3 new · 113 papers total today</span>
+<div class="chips"><span class="chip">15.2%</span><span class="chip">16.7%</span></div>
+<p><b>Innovation highlight:</b> LIME-Rec improved Recall@10 by up to 15.2% relative over the LM-based generative recommender GRAM without autoregressive LM decoding, and DART-Rec improved Recall@10 by 16.7% relative over a fine-tuned LM controller.</p>
+<p><b>Achievement:</b> LIME-Rec improved Recall@10 by up to 15.2% relative over the LM-based generative recommender GRAM without autoregressive LM decoding, and DART-Rec improved Recall@10 by 16.7% relative over a fine-tuned LM controller.</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.36146">Scale-aware Identifiers for Generative Recommendation</a> — similarity 0.796</p>
+<p><b>Technique mix:</b> Multimodal / perception (1) [rare/new], Fine-tuning / SFT (1) [rare/new], Memory / retrieval (1) [rare/new]</p>
+<p>This cluster investigates how large language models and agentic architectures can improve recommender systems while addressing serving-time inference cost, reasoning efficiency, and communication asymmetry between users and items. Shared methods include latent and hierarchical reasoning…</p>
+</article><article id="group-33">
+<strong>Agentic Robot Policy Synthesis and Control <a class="permalink" href="#group-33">§ share</a></strong>
+<span>3 new · 113 papers total today</span>
+<div class="chips"><span class="chip">6.7%</span><span class="chip">76.7%</span></div>
+<p><b>Innovation highlight:</b> COMPASS compiled agent decisions into a stateful potential field and improved average success from 6.7% to 76.7% versus an unspecified baseline on four real bimanual tasks.</p>
+<p><b>Achievement:</b> COMPASS compiled agent decisions into a stateful potential field and improved average success from 6.7% to 76.7% versus an unspecified baseline on four real bimanual tasks.</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.36391">ForceDuplex: Full-Duplex Force-Aware Robot Agents that Listen, Feel and Revise While Acting</a> — similarity 0.751</p>
+<p><b>Technique mix:</b> Memory / retrieval (2), Multimodal / perception (1) [rare/new]</p>
+<p>This cluster investigates how vision-language agents, program synthesis, and diagnostic benchmarks can bridge high-level reasoning with dexterous robotic control. Papers address slow or coarse VLM agents, black-box visuomotor policies, and instruction-fidelity gaps through compiled task fields,…</p>
+</article><article id="group-40">
+<strong>Physically Consistent and Controllable Video Generation <a class="permalink" href="#group-40">§ share</a></strong>
+<span>3 new · 113 papers total today</span>
+
+<p><b>Innovation highlight:</b> VideoCoCo improves OmniWeaving on PhyGenBench from 0.475 to 0.558 (+0.083) and on VBench-2.0 from 52.18 to 77.88 (+25.70) using executable Blender code as process-level chain-of-thought.</p>
+<p><b>Achievement:</b> VideoCoCo improves OmniWeaving on PhyGenBench from 0.475 to 0.558 (+0.083) and on VBench-2.0 from 52.18 to 77.88 (+25.70) using executable Blender code as process-level chain-of-thought.</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.36125">VE-Coder: Harnessing Coding Agents for Video Editing</a> — similarity 0.837</p>
+<p><b>Technique mix:</b> Multimodal / perception (1) [rare/new], Context compression (1) [rare/new], Prompting / workflow (1) [rare/new]</p>
+<p>This cluster addresses the gap between visually convincing video generation and physical/constraint fidelity, where models produce identity changes, wrong event order, and incoherent dynamics. Papers propose benchmarks and training-free or agentic frameworks that introduce executable code (e.g.,…</p>
+</article><article id="group-34">
+<strong>Off-Policy RL Stability and Self-Training <a class="permalink" href="#group-34">§ share</a></strong>
+<span>2 new · 113 papers total today</span>
+
+<p><b>Innovation highlight:</b> RE(S) theory proves Θ(1/T) convergence rate for any fixed S≥1, with S affecting only burn-in length; at weak initialization RE(S) with suitable S avoids RE(1) detours and converges significantly faster—improvement vs baseline not reported.</p>
+<p><b>Achievement:</b> 2 new papers average 0.57 similarity to prior work; quantitative improvement vs baseline not reported in the supplied abstract.</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.37479">Nonmonotone Scaling of Best-of-N under Reward Misalignment</a> — similarity 0.631</p>
+<p><b>Technique mix:</b> Inference / serving (1) [rare/new], Evaluation / benchmark (1) [rare/new]</p>
+<p>This cluster examines reinforcement learning (RL) and policy learning, focusing on the trade-offs between on-policy and off-policy data, sample efficiency, stability, and evaluation reliability. Representative works address convergence theory for reward-weighted self-training, minimal off-policy…</p>
+</article><article id="group-56">
+<strong>Agentic 3D Scene Reconstruction <a class="permalink" href="#group-56">§ share</a></strong>
+<span>2 new · 113 papers total today</span>
+<div class="chips"><span class="chip">20%</span></div>
+<p><b>Innovation highlight:</b> Unravel: training-free agentic peeling, point-cloud spatial recovery, and physical settling reportedly recover more objects and improve physical plausibility versus existing methods, but numeric deltas are not reported (improvement vs baseline not reported).</p>
+<p><b>Achievement:</b> AHa-3D: 3D-based feedback and numerical solvers reduce Chamfer Distance by 20% and halve photometric loss versus the best prior method on HARMONY300.</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.36647">Open-World 4D Visual Grounding in Dynamic Point Cloud Sequences</a> — similarity 0.729</p>
+<p><b>Technique mix:</b> Fine-tuning / SFT (1) [rare/new], Multimodal / perception (1) [rare/new]</p>
+<p>This cluster studies reconstructing, editing, and evaluating complete multi-object 3D scenes from images or video, with a rising emphasis on interactive, physically plausible assets and agentic feedback loops. Work includes training-free single-image scene unravelling, feed-forward spatial relation…</p>
+</article><article id="group-52">
+<strong>LLM Output Diversity and Creative Generation <a class="permalink" href="#group-52">§ share</a></strong>
+<span>2 new · 113 papers total today</span>
+<div class="chips"><span class="chip">2.4x</span><span class="chip">11.0x</span></div>
+<p><b>Innovation highlight:</b> Gacha Decoding achieves up to 2.4x Vendi over the next-best prior approach at equal quality and reaches the same number of high-quality modes with 11.0x fewer samples.</p>
+<p><b>Achievement:</b> Gacha Decoding achieves up to 2.4x Vendi over the next-best prior approach at equal quality and reaches the same number of high-quality modes with 11.0x fewer samples.</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.36288">See the Deck, Remember What Works: Aesthetic Slide Generation through Experience Accumulation</a> — similarity 0.812</p>
+<p><b>Technique mix:</b> Evaluation / benchmark (1) [rare/new], Fine-tuning / SFT (1) [rare/new]</p>
+<p>The cluster addresses the tendency of post-trained LLMs to produce homogeneous, repetitive outputs in open-ended and verifiable tasks. Methods include sampling-time logit adjustments (DRY), instruction-tuning for creativity (CreativeInstruct), inference-time RNG-guided decoding (Gacha Decoding),…</p>
+</article><article id="group-11">
+<strong>Self-Evolving Agent Skill Libraries <a class="permalink" href="#group-11">§ share</a></strong>
+<span>2 new · 113 papers total today</span>
+<div class="chips"><span class="chip">+1.92 points</span></div>
+<p><b>Innovation highlight:</b> MetaSkill-Evolve makes skill improvement recursive via a two-timescale loop, improving held-out test accuracy over the raw backbone by +23.54, +16.09, and +1.92 points on OfficeQA, SealQA, and ALFWorld respectively.</p>
+<p><b>Achievement:</b> MetaSkill-Evolve makes skill improvement recursive via a two-timescale loop, improving held-out test accuracy over the raw backbone by +23.54, +16.09, and +1.92 points on OfficeQA, SealQA, and ALFWorld respectively.</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.36903">Beyond Initial Skills: Contrast-Guided Skill Evolution for Robust Learning in LLM Agents</a> — similarity 0.861</p>
+<p><b>Technique mix:</b> Evaluation / benchmark (1) [rare/new], Inference / serving (1) [rare/new]</p>
+<p>This cluster studies how large language model agents can accumulate, validate, refine, and transfer reusable procedural knowledge (skills) for recurring tasks without parameter updates. The shared problem is that skill induction, abstraction, retrieval, and revision can degrade performance when…</p>
+</article><article id="group-15">
+<strong>LLM behavioral biases and alignment measurement <a class="permalink" href="#group-15">§ share</a></strong>
+<span>2 new · 113 papers total today</span>
+<div class="chips"><span class="chip">66.5%</span><span class="chip">10.3%</span></div>
+<p><b>Innovation highlight:</b> Contrastive calibration without retraining restored all six psychological categories to human baseline in benevolence bias, versus uncalibrated aligned LLMs; exact numeric delta not reported (improvement vs baseline not reported).</p>
+<p><b>Achievement:</b> No-source conformity condition showed harmful revision in 66.5% of initially correct cases versus 10.3% under plain re-ask, an increase of 56.2 percentage points.</p>
+<p><b>Outstanding new work:</b> <a href="https://arxiv.org/abs/2612.36859">Language Models Weigh Reasons: Mechanistic Evidence of Moral Competence</a> — similarity 0.831</p>
+<p><b>Technique mix:</b> Other / unspecified (2)</p>
+<p>This cluster investigates how large language models (LLMs) behave when conditioned on personas, societal roles, or social cues, focusing on biases such as benevolence bias, authority-induced sycophancy, and apparent conformity. The shared research problem is whether prompting or internal…</p>
+</article>
+</main></body></html>
